@@ -1,48 +1,54 @@
-# SHITRENDY
+# SheeTrendy: Fashion Export Website
 
-SHITRENDY is a professionally designed informational website developed to present and promote the Sheetrendy brand. The platform provides structured and engaging content about the brand’s identity, mission, products, and current trends, delivering a seamless digital experience across devices.
+A one-page business website for **SheeTrendy**, a wholesale fashion export company that sources women's and men's clothing and accessories from Turkey, China and Dubai for retailers and distributors.
 
-## Overview
+**Live site:** https://vincent-zeitouny.github.io/sheetrendy-website/
 
-This project was built to establish a strong online presence for Sheetrendy by offering visitors clear, accessible, and visually appealing brand information. The website emphasizes usability, performance, and modern design standards.
+## Sections
 
-## Key Features
+| Section | What it shows |
+|---|---|
+| Home | Headline and what the company does |
+| Why Choose Us | Global shipping, quality control, trusted partners |
+| How We Work | Order → production → shipping |
+| Products | Women's fashion, men's fashion, accessories |
+| Sourcing | Turkey, China and Dubai (UAE) |
+| Reviews | Client feedback |
+| Contact | Request a wholesale quote by WhatsApp or email |
 
-- Modern and responsive user interface  
-- Mobile-first design approach  
-- Structured and organized content layout  
-- Cross-browser compatibility  
-- Optimized performance and accessibility  
+## Features
 
-## Technologies Used
+- Responsive layout: a full-screen menu on phones and tablets, a top navigation bar on desktop
+- Floating WhatsApp button and pre-written WhatsApp / email quote requests
+- Lazy-loaded, size-optimised images
 
-- HTML5 – Semantic structure  
-- CSS3 – Styling and responsive design  
-- JavaScript – Interactive functionality  
+## Run it locally
 
-## Project Structure
+No install or build step: it is plain HTML, CSS and a few lines of JavaScript.
 
-SHITRENDY/
-│── index.html
-│── assets/
-│   ├── css/
-│   ├── js/
-│   └── images/
+```bash
+git clone https://github.com/vincent-zeitouny/sheetrendy-website.git
+cd sheetrendy-website
+```
 
-## Project Objectives
+Then open `index.html` in your browser.
 
-- Present Sheetrendy as a professional brand online  
-- Improve brand visibility and accessibility  
-- Deliver a smooth and engaging user experience  
-- Maintain clean, maintainable, and scalable code  
+## Files
 
-## Future Improvements
+| File | What it is |
+|---|---|
+| `index.html` | The page and its menu script |
+| `style.css` | All styling, including the mobile layout |
+| `images/` | Men's fashion photo and the SheeTrendy logo (used as the tab icon) |
 
-- SEO optimization  
-- Performance enhancements  
-- Content management integration  
-- Deployment to a live hosting platform  
+## Built with
+
+HTML5, CSS3 and vanilla JavaScript.
 
 ## Author
 
-Developed as a professional web development project.
+Vincent Antoun-Zeitouny
+
+## License
+
+[MIT](LICENSE)
